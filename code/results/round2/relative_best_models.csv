@@ -1,0 +1,4 @@
+scenario,target,target_kind,features,model,n_series,n,R2,MAE,RMSE,rho_unweighted,rho_weighted,diracc_unweighted,diracc_weighted
+main,Epit_V_SCE,delta,delta,GPR,8,117,0.08,0.1219,0.1474,0.4282,0.418,0.6632,0.5594
+main,log10_icorr,delta,delta,Ridge,6,105,-1.093,0.2642,0.3365,0.1401,0.2792,0.5501,0.5946
+main,Ecorr_V_SCE,delta,logratio,RandomForest,9,122,0.0491,0.0492,0.0662,0.3596,0.3584,0.6555,0.6361

@@ -1,0 +1,7 @@
+scenario,target,model,features,diracc_unweighted,null_mean,p_value,series_above_0.5
+main,Epit_V_SCE,GPR,delta,0.6632,0.4991,0.0085,5/8
+main,log10_icorr,Ridge,delta,0.5501,0.5024,0.2574,4/6
+main,Ecorr_V_SCE,RandomForest,logratio,0.6555,0.5016,0.0135,7/9
+no_P12,Epit_V_SCE,GPR,delta,0.6651,0.4983,0.014,5/7
+no_P12,log10_icorr,Ridge,delta,0.5371,0.4987,0.3298,3/5
+no_P12,Ecorr_V_SCE,RandomForest,logratio,0.6189,0.4984,0.0585,5/8

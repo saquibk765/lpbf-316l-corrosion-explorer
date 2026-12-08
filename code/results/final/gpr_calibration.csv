@@ -1,0 +1,7 @@
+model_file,target,n_oof,cover_1sigma,cover_2sigma,sigma_scale,cover_1sigma_scaled,cover_2sigma_scaled,median_sigma
+abs_P12__Epit.joblib,Epit_V_SCE,770,0.6,0.9143,1.0,0.6,0.9143,0.1161
+abs_P12__Ecorr.joblib,Ecorr_V_SCE,770,0.6156,0.913,1.0,0.6156,0.913,0.074
+abs_P12__log10_icorr.joblib,log10_icorr,770,0.6442,0.9338,1.0,0.6442,0.9338,0.2067
+abs_P12__CR_mpy.joblib,CR_mpy,770,0.6818,0.8844,1.0,0.6818,0.8844,7.6671
+rel__dEpit.joblib,Epit_V_SCE,117,0.7521,0.9573,1.0,0.7521,0.9573,0.1901
+rel__dEcorr.joblib,Ecorr_V_SCE,122,0.582,0.7377,1.0,0.582,0.7377,0.0379

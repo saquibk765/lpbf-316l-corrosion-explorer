@@ -1,0 +1,21 @@
+target,model,protocol,n_rows,n,R2,MAE,RMSE
+Epit_V_SCE,RidgeCV,their protocol: mixup x3 then random 80/20,231,47,0.2934,0.0692,0.0901
+Epit_V_SCE,RidgeCV,"same random 80/20, no mixup",77,16,0.2002,0.0835,0.1003
+Epit_V_SCE,RandomForestRegressor,their protocol: mixup x3 then random 80/20,231,47,0.5687,0.0505,0.0704
+Epit_V_SCE,RandomForestRegressor,"same random 80/20, no mixup",77,16,0.2081,0.0824,0.0998
+Epit_V_SCE,XGBRegressor,their protocol: mixup x3 then random 80/20,231,47,0.3945,0.0629,0.0834
+Epit_V_SCE,XGBRegressor,"same random 80/20, no mixup",77,16,0.0065,0.0906,0.1117
+Ecorr_V_SCE,RidgeCV,their protocol: mixup x3 then random 80/20,231,47,0.0822,0.0583,0.0718
+Ecorr_V_SCE,RidgeCV,"same random 80/20, no mixup",77,16,-0.0365,0.0472,0.0658
+Ecorr_V_SCE,RandomForestRegressor,their protocol: mixup x3 then random 80/20,231,47,0.5275,0.0396,0.0515
+Ecorr_V_SCE,RandomForestRegressor,"same random 80/20, no mixup",77,16,-0.0186,0.0462,0.0653
+Ecorr_V_SCE,XGBRegressor,their protocol: mixup x3 then random 80/20,231,47,0.3591,0.0478,0.06
+Ecorr_V_SCE,XGBRegressor,"same random 80/20, no mixup",77,16,-0.271,0.0513,0.0729
+log10_icorr,RandomForestRegressor,their protocol: mixup x3 then random 80/20,231,47,0.8325,0.0739,0.1031
+log10_icorr,RandomForestRegressor,"same random 80/20, no mixup",77,16,0.1645,0.2279,0.2831
+log10_icorr,XGBRegressor,their protocol: mixup x3 then random 80/20,231,47,0.7803,0.0857,0.1181
+log10_icorr,XGBRegressor,"same random 80/20, no mixup",77,16,0.2222,0.2114,0.2732
+CR_mpy,RandomForestRegressor,their protocol: mixup x3 then random 80/20,231,47,0.81,3.0208,4.3697
+CR_mpy,RandomForestRegressor,"same random 80/20, no mixup",77,16,0.1278,9.2188,10.7669
+CR_mpy,XGBRegressor,their protocol: mixup x3 then random 80/20,231,47,0.7006,3.7183,5.4853
+CR_mpy,XGBRegressor,"same random 80/20, no mixup",77,16,0.3203,7.8205,9.5051

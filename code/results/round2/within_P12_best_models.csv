@@ -1,0 +1,5 @@
+target,features,model,R2_mean,R2_std,MAE_mean,MAE_std,RMSE_mean,RMSE_std
+Epit_V_SCE,raw,Ridge,0.0757,0.0233,0.0976,0.0015,0.1214,0.0015
+Ecorr_V_SCE,raw,Ridge,0.0528,0.0468,0.0627,0.0016,0.0781,0.0019
+log10_icorr,raw+physics,RandomForest,0.1748,0.0417,0.1743,0.0056,0.2227,0.0056
+CR_mpy,raw+physics,RandomForest,0.1422,0.0589,7.0549,0.2638,8.9396,0.3069
